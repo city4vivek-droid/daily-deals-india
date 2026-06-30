@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily Deals India</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#f4f4f4;
+color:#333;
+}
+header{
+background:#131921;
+color:#fff;
+padding:20px;
+text-align:center;
+}
+header h1{
+margin:0;
+}
+nav{
+background:#ff9900;
+padding:12px;
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+nav a{
+text-decoration:none;
+color:#000;
+font-weight:bold;
+}
+.hero{
+padding:50px 20px;
+text-align:center;
+background:white;
+}
+.hero h2{
+font-size:36px;
+}
+.btn{
+display:inline-block;
+padding:12px 20px;
+background:#ff9900;
+color:#000;
+text-decoration:none;
+border-radius:6px;
+font-weight:bold;
+}
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+padding:30px;
+}
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 2px 8px rgba(0,0,0,.15);
+text-align:center;
+}
+.card img{
+width:100%;
+border-radius:8px;
+}
+footer{
+background:#131921;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>🇮🇳 Daily Deals India</h1>
+<p>Best Amazon Deals Every Day</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Electronics</a>
+<a href="#">Kitchen</a>
+<a href="#">Home</a>
+<a href="#">Today's Deals</a>
+</nav>
+
+<section class="hero">
+<h2>Save Money Every Day!</h2>
+<p>Discover the best Amazon deals handpicked for you.</p>
+<a class="btn" href="#">Explore Deals</a>
+</section>
+
+<section class="products">
+
+<div class="card">
+<h3>Wireless Earbuds</h3>
+<p>⭐⭐⭐⭐☆</p>
+<p>Replace with your Amazon affiliate link.</p>
+<a class="btn" href="#">Buy on Amazon</a>
+</div>
+
+<div class="card">
+<h3>Air Fryer</h3>
+<p>⭐⭐⭐⭐⭐</p>
+<p>Replace with your Amazon affiliate link.</p>
+<a class="btn" href="#">Buy on Amazon</a>
+</div>
+
+<div class="card">
+<h3>Mixer Grinder</h3>
+<p>⭐⭐⭐⭐☆</p>
+<p>Replace with your Amazon affiliate link.</p>
+<a class="btn" href="#">Buy on Amazon</a>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Daily Deals India</p>
+<p>As an Amazon Associate, I earn from qualifying purchases.</p>
+</footer>
+
+</body>
+</html>
